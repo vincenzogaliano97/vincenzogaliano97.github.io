@@ -20,6 +20,6 @@ Titoli ampi, contrasto tra sans e serif, presentazione personale, percorso e con
 ## Progetti
 L'utente è co-sviluppatore attivo di Norma e ShellBay. Usare la dicitura confermata «Co-sviluppatore del progetto», senza attribuire responsabilità specifiche non confermate.
 
-Norma: piattaforma di normalizzazione documentale con riconoscimento layout, OCR, mappatura visuale, template, esportazione e code di elaborazione. Tecnologie verificate nei repository locali: ASP.NET Core, React, TypeScript, PostgreSQL e Docker. Sito: https://normalizer.it.
+Norma: piattaforma di normalizzazione documentale con riconoscimento layout, OCR, mappatura visuale, template, esportazione e code di elaborazione. Tecnologie verificate nei repository locali: ASP.NET Core, React, TypeScript, PostgreSQL e Docker.
 
 ShellBay: applicazione desktop per macOS, Windows e Linux con SSH, SFTP, FTP/FTPS/S3, RDP/VNC, tunnel, VPN, editor Monaco e vista Progetto con Git. Tecnologie: Electron, Node.js, JavaScript, xterm.js, ssh2. Fonti locali: PRODUCT.md e progetti .csproj di Normalizer; README.it.md e package.json di ShellBay.
